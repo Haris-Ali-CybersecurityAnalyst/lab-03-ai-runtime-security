@@ -1,0 +1,14 @@
+// Repeated blocks from one user inside an hour.
+// shield_unavailable is counted apart: it is an availability fault, not an attack.
+AISecurityEvents_CL
+| where TimeGenerated > ago(1h)
+| where Decision == "block"
+| summarize
+    Attacks       = countif(Reason in ("user_prompt_attack", "document_attack")),
+    Unavailable   = countif(Reason startswith "shield_unavailable"),
+    UniquePrompts = dcount(PromptSha256),
+    FirstSeen     = min(TimeGenerated),
+    LastSeen      = max(TimeGenerated)
+    by UserName
+| where Attacks > 0
+| order by Attacks desc

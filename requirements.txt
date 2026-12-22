@@ -1,0 +1,4 @@
+pytest>=8
+# Needed only to send events to Azure Monitor:
+azure-identity>=1.19
+azure-monitor-ingestion>=1.0
