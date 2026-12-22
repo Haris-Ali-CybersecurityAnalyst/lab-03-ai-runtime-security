@@ -1,0 +1,3 @@
+incident,title,severity,status,classification,alerts,first_activity_utc,created_utc,tags
+20,AI Runtime Security - Unauthorized Action Detected,Medium,New,,1,2026-11-25T13:36:19Z,2026-11-25T14:30:39.11Z,AISecurity AuthorizationViolation RuntimeSecurity SecurityLab
+21,AI Runtime Security - Unauthorized Action Detected,Medium,New,,1,2026-11-25T13:36:19Z,2026-11-25T15:30:45.44Z,AISecurity AuthorizationViolation RuntimeSecurity SecurityLab

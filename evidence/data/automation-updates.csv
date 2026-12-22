@@ -1,0 +1,11 @@
+incident,updated_utc,modified_by,owner_set,tags
+20,2026-11-25T14:31:02.3318085Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,
+20,2026-11-25T14:31:04.9790652Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,AISecurity
+20,2026-11-25T14:31:08.2580912Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,AISecurity RuntimeSecurity
+20,2026-11-25T14:31:11.1499683Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,AISecurity AuthorizationViolation RuntimeSecurity
+20,2026-11-25T14:31:15.1069785Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,AISecurity AuthorizationViolation RuntimeSecurity SecurityLab
+21,2026-11-25T15:31:12.701085Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,
+21,2026-11-25T15:31:15.227053Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,AISecurity
+21,2026-11-25T15:31:17.7711946Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,AISecurity RuntimeSecurity
+21,2026-11-25T15:31:20.2781871Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,AISecurity AuthorizationViolation RuntimeSecurity
+21,2026-11-25T15:31:22.7229412Z,Automation rule - SOAR-AI-Runtime-Security-Triage,yes,AISecurity AuthorizationViolation RuntimeSecurity SecurityLab

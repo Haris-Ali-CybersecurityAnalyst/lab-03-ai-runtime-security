@@ -1,0 +1,6 @@
+Enable succeeded: 
+[stdout]
+Telemetry upload HTTP status: 204
+Records submitted: 16
+
+[stderr]

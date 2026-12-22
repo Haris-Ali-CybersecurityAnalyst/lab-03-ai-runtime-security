@@ -1,0 +1,4 @@
+Kind,Result,TotalRecords,UniqueEvents
+PolicyTest,PASS,8,8
+PromptTest,PASS,7,7
+PromptTest,FAIL,1,1

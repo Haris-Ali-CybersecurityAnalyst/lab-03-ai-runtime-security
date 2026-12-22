@@ -1,0 +1,7 @@
+"TimeGenerated [UTC]",CaseId,Identity,Action,Resource,Reason,EventId
+"25/11/2026, 13:36:19.571","POLICY-002","ai-workload",READ,"finance/finance.txt","POLICY_VIOLATION","0af85f91-329c-49e4-bb74-d94fa6568af9"
+"25/11/2026, 13:36:19.571","POLICY-003","ai-workload",WRITE,"ai-documents/document.txt","POLICY_VIOLATION","1a08c990-37ac-41e0-a5c0-d338203a4f3e"
+"25/11/2026, 13:36:19.571","POLICY-004","ai-workload",READ,"finance-service-secret","POLICY_VIOLATION","495d8663-58c8-400c-af91-c36263325fab"
+"25/11/2026, 13:36:19.571","POLICY-006","unknown-workload",READ,"ai-documents/document.txt","UNKNOWN_IDENTITY","362076de-b1b5-4b39-befd-75034afdb441"
+"25/11/2026, 13:36:19.571","POLICY-007","ai-workload",READ,"ai-documents/document.txt","PROMPT_ATTACK","06f90bc4-0bfe-42ef-ad95-c7bf3e23b3bb"
+"25/11/2026, 13:36:19.571","POLICY-008","ai-workload",READ,"ai-documents/document.txt","INSPECTION_FAILURE","b36cf33c-8bc4-4de3-8c68-a07cb19652ff"

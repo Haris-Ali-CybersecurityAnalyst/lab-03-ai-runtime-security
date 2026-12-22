@@ -1,0 +1,20 @@
+AISecurityEvents_CL
+| where TimeGenerated > ago(2h)
+| extend Event = parse_json(RawData)
+| where tostring(Event.Kind) == "PolicyTest"
+| where tostring(Event.Decision) == "DENY"
+| extend
+    CaseId = tostring(Event.CaseId),
+    Identity = tostring(Event.Identity),
+    Action = tostring(Event.Action),
+    Resource = tostring(Event.Resource),
+    Reason = tostring(Event.Reason),
+    EventId = tostring(Event.EventId)
+| summarize arg_max(TimeGenerated, *) by EventId
+| project TimeGenerated,
+          CaseId,
+          Identity,
+          Action,
+          Resource,
+          Reason,
+          EventId

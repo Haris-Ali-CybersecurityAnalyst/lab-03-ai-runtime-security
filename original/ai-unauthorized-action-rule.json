@@ -1,0 +1,39 @@
+{
+  "kind": "Scheduled",
+  "properties": {
+    "alertRuleTemplateName": null,
+    "description": "Detects denied AI workload actions, prompt attacks, unknown identities and inspection failures",
+    "displayName": "AI Runtime Security - Unauthorized Action Detected",
+    "enabled": true,
+    "eventGroupingSettings": {
+      "aggregationKind": "SingleAlert"
+    },
+    "incidentConfiguration": {
+      "createIncident": true,
+      "groupingConfiguration": {
+        "enabled": false,
+        "groupByAlertDetails": [],
+        "groupByCustomDetails": [],
+        "groupByEntities": [],
+        "lookbackDuration": "PT5H",
+        "matchingMethod": "AllEntities",
+        "reopenClosedIncident": false
+      }
+    },
+    "lastModifiedUtc": "2026-11-25T14:29:01.8431023Z",
+    "query": "AISecurityEvents_CL\r\n| where TimeGenerated > ago(2h)\r\n| extend Event = parse_json(RawData)\r\n| where tostring(Event.Kind) == \"PolicyTest\"\r\n| where tostring(Event.Decision) == \"DENY\"\r\n| extend\r\n    CaseId = tostring(Event.CaseId),\r\n    Identity = tostring(Event.Identity),\r\n    Action = tostring(Event.Action),\r\n    Resource = tostring(Event.Resource),\r\n    Reason = tostring(Event.Reason),\r\n    EventId = tostring(Event.EventId)\r\n| summarize arg_max(TimeGenerated, *) by EventId\r\n| project TimeGenerated,\r\n          CaseId,\r\n          Identity,\r\n          Action,\r\n          Resource,\r\n          Reason,\r\n          EventId",
+    "queryFrequency": "PT5M",
+    "queryPeriod": "PT2H",
+    "severity": "Medium",
+    "suppressionDuration": "PT1H",
+    "suppressionEnabled": true,
+    "tactics": [
+      "Execution"
+    ],
+    "techniques": [
+      "T1059"
+    ],
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0
+  }
+}

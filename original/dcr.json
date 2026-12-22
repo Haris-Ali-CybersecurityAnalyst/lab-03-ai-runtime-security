@@ -1,0 +1,30 @@
+{
+  "location": "eastus",
+  "kind": "Direct",
+  "properties": {
+    "streamDeclarations": {
+      "Custom-AISecurityEvents": {
+        "columns": [
+          {"name": "TimeGenerated", "type": "datetime"},
+          {"name": "RawData", "type": "string"}
+        ]
+      }
+    },
+    "destinations": {
+      "logAnalytics": [
+        {
+          "workspaceResourceId": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.OperationalInsights/workspaces/law-security-1795502051",
+          "name": "SecurityWorkspace"
+        }
+      ]
+    },
+    "dataFlows": [
+      {
+        "streams": ["Custom-AISecurityEvents"],
+        "destinations": ["SecurityWorkspace"],
+        "transformKql": "source",
+        "outputStream": "Custom-AISecurityEvents_CL"
+      }
+    ]
+  }
+}
